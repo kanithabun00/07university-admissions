@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>University Admissions</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+
+<body>
+    <div id="headerWrapper">
+	    <header id="top">
+            <img src="images/logo1x.png" alt="logo" width="35" height="40" srcset="images/logo1x.png 1x, images/logo2x.png 2x, images/logo3x.png 3x">
+		    <span>Praise University</span>
+            <a href="#navlinks">&#9776;</a>
+	    </header>
+    </div> <!-- end header wrapper -->
+
+   
+    <div id="navWrapper">
+        <nav id="navlinks">
+            <a href="#top">&#10005</a>
+            <ul>
+                <li><a href="#">Students</a></li>
+                <li class="active"><a href="#">Apply</a></li>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Tuition</a></li>
+            </ul>
+        </nav>
+    </div> <!-- end nav wrapper -->
+
+    <div id="mainWrapper">
+        <main>
+            <h1>Apply</h1>
+            <p>Thank you for your interest in Praise University! As part of the application process, you must create an account in order to track your admission documents and receive information from us. Sections with a red border are required information. If you have any questions, please contact the Admission Office at 1-800-860-8260.</p>
+
+            <form method="GET" action="thanks.html" class="uni-form" autocomplete="on">
+
+                <h3>Contact Information</h3>
+                <label>First Name<input type="text" name="fname" autocomplete="given-name" required title="Enter Your First Name Here"></label>
+                <label>Last Name<input type="text" name="lname" autocomplete="family-name" required title="Enter Your Last Name Here"></label>
+                <label>Email<input type="email" name="email" autocomplete="email" required title="Enter Your Email Here"></label>
+                <label>Phone Number<input type="tel" name="phone" autocomplete="tel" required title="Enter Your Phone Number Here"></label>
+                <label>Address<input type="text" name="address" autocomplete="street-address" title="Enter Your Address Here"></label>
+                <label>City<input type="text" name="city" autocomplete="address-level2" title="Enter Your City Here"></label>
+                <label>State<input type="text" name="state" autocomplete="address-level1" title="Enter Your State Here"></label>
+                <label>Zip Code<input type="text" name="zip-code" autocomplete="postal-code" title="Enter Your Zip Code Here"></label>
+
+                <h3>Communication Preferences</h3>
+                <label><input type="radio" name="comm" value="via-text"> Send Text Message Updates</label>
+                <label><input type="radio" name="comm" value="via-email"> Send Email Updates</label>
+                <label><input type="radio" name="comm" value="via-mail"> Send Mail Updates</label>
+
+                <h3>Previous School Information</h3>
+                <label>School Type
+                    <select name="school-type">
+                        <option>Please Select</option>
+                        <option value="hs">High School</option>
+                        <option value="cc">Community College</option>
+                        <option value="uni">University</option>
+                    </select>
+                </label>
+                <label>High School Graduation Date<input type="date" name="hs-grad-date"></input>
+                </label>
+
+                <h3>Education Completed</h3>
+                <label><input type="checkbox" name="ged"> GED</label>
+                <label><input type="checkbox" name="diploma"> High School Diploma</label>
+                <label><input type="checkbox" name="diploma"> 2-year Associate Degree</label>
+
+                <h3>Account Information</h3>
+                <label>Username (at least 6 characters long)<input type="text" name="username" required minlength="6" title="Enter a username that is at least 6 characters long"></label>
+                <label>Password (6-10 letters or numbers)<input type="password" name="password" required pattern="[A-Za-z0-9]{6,10}" title="Enter a password that is between 6-10 letters or numbers"></label>
+
+                <input type="submit" value="Create an Account">
+            </form>
+        </main>
+    </div> <!-- end main wrapper -->
+    
+    <div id="footerWrapper">
+        <footer>
+            <p>&copy; 2026 &bull; Kanitha Bun</p>
+        </footer>
+    </div> <!-- end footer wrapper -->
+   
+</body>
+</html> 

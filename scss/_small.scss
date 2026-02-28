@@ -1,0 +1,170 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+} //end all elements
+
+
+/* --------------------------- BODY --------------------------- */
+body {
+    font-family: $defaultFont;
+    font-weight: $lightWeight;
+    min-width: 320px;
+    display: grid;
+}
+
+
+/* --------------------------- HEADER --------------------------- */
+#headerWrapper {
+    background-color: $primaryColor;
+}
+header {
+    display: grid;
+    grid-template-columns: 35px auto 44px;
+    column-gap: $gutter;
+    align-items: center; //vertically
+    padding: 1rem $gutter;
+    img {
+        width: 100%;
+        height: auto;
+    }
+    span {
+        font-size: 1.6rem;
+        font-weight: $mediumWeight;
+        color: #F7F4F3;
+    }
+} //end header
+
+
+/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+#navWrapper {
+    grid-row-start: 4;
+}
+
+#top a, #navlinks > a {
+    display: block;
+    text-align: right;
+    font-size: 1.6rem;
+    height: 44px;
+    text-decoration: none;
+    color: #F7F4F3;
+}
+
+#top a {
+    font-size: 1.8rem;
+}
+
+#navlinks > a {
+    padding: 15px 13px 0 0;
+    color: $primaryColor;
+    font-weight: $boldWeight;
+}
+
+nav {
+    height: 100vh;
+    background-color: #F7F4F3;
+    ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+    li a {
+        display: block;
+        color: $tertiaryColor;
+        padding: 1rem 2vw;
+        text-decoration: none;
+        text-align: center;
+    }
+    li.active a {
+        color: $primaryColor;
+        font-weight: $semiBoldWeight;
+    }
+}
+
+
+/* --------------------------- MAIN --------------------------- */
+main {
+    margin: 0 $gutter;
+    h1 {
+        font-size: 2rem;
+        color: $primaryColor;
+        font-weight: $semiBoldWeight;
+    }
+    p {
+        line-height: $leading;
+    }
+} 
+
+form.uni-form {
+    margin-top: 2.5rem;
+    label {
+        display: block;
+        font-size: .95rem;
+        font-weight: $mediumWeight;
+        padding-top: 1rem;
+        margin-bottom: .4rem;
+        color: $tertiaryColor;
+    }
+    h3 {
+        font-size: 1.2rem;
+        font-weight: $semiBoldWeight;
+        color: $secondaryColor;
+        margin: 1.5rem 0 .2rem 0;
+        border-bottom: 1px solid #EEEEEE;
+    }
+    input[type=text], [type=tel], [type=email], [type=password], [type=date], select {
+        display: block;
+        margin: .3rem 0;
+        border: 1px solid #A5B2BD;
+        border-radius: 4px;
+        border-left-width: 4px;
+        border-left-color: #92A8B3;
+        font-size: 1rem;
+        width: 344px;
+        padding: .5rem .8rem;
+    }
+    input:required {
+        border-left-color: #8C2F39;
+    }
+    input:focus {
+        border-left-color: $primaryColor;
+    }
+    input:required:valid {
+        border-color: #5990C0;
+        border-left-color: #5990C0;
+    }
+    input[type=submit] {
+        border: none;
+        background-color: $primaryColor;
+        color: #F7F4F3;
+        border-radius: 8px;
+        padding: .8rem 1.5rem;
+        margin: 2rem 0;
+        width: 344px;
+        font-size: 1.2rem;
+        -webkit-appearance: none;
+        appearance: none;
+    }
+} //end main
+
+
+/* --------------------------- FOOTER --------------------------- */
+#footerWrapper {
+    border-top: 1px solid $primaryColor;
+    margin-top: 6rem;
+} //end footer wrapper
+
+footer {
+    font-size: .85rem;
+    padding: .8rem $gutter;
+    color: $secondaryColor;
+    text-align: center;
+    line-height: $leading;
+} //end footer
